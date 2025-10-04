@@ -1,0 +1,24 @@
+wallpaper: "/home/artem/Pictures/mntn.jpg"
+
+special:
+    background: "#020F1B"
+    foreground: "#e0b0bb"
+    cursor: "#e0b0bb"
+
+colors:
+    color0: "#020F1B"
+    color1: "#4A4458"
+    color2: "#674E68"
+    color3: "#863D4C"
+    color4: "#9C546E"
+    color5: "#D16775"
+    color6: "#A86989"
+    color7: "#e0b0bb"
+    color8: "#9c7b82"
+    color9: "#4A4458"
+    color10: "#674E68"
+    color11: "#863D4C"
+    color12: "#9C546E"
+    color13: "#D16775"
+    color14: "#A86989"
+    color15: "#e0b0bb"

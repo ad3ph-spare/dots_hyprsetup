@@ -1,0 +1,16 @@
+/* ROUNDED THEME FOR ROFI */
+/* Author: Newman Sanchez (https://github.com/newmanls) */
+
+* {
+    bg0:    rgba(224, 176, 187, 0.93);
+    bg1:    rgba(224, 176, 187, 0.93);
+    bg2:    rgba(164, 136, 165, 0.93);
+    bg3:    rgba(164, 136, 165, 0.93);
+
+    fg0:    #020f1b;
+    fg1:    #020f1b;
+    fg2:    #020f1b;
+    fg3:    #020f1b;
+}
+
+@import "template/rounded-template.rasi"

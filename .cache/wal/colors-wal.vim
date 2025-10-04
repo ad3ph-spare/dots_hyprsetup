@@ -1,0 +1,23 @@
+" Special
+let wallpaper  = "/home/artem/Pictures/mntn.jpg"
+let background = "#020F1B"
+let foreground = "#e0b0bb"
+let cursor     = "#e0b0bb"
+
+" Colors
+let color0  = "#020F1B"
+let color1  = "#4A4458"
+let color2  = "#674E68"
+let color3  = "#863D4C"
+let color4  = "#9C546E"
+let color5  = "#D16775"
+let color6  = "#A86989"
+let color7  = "#e0b0bb"
+let color8  = "#9c7b82"
+let color9  = "#4A4458"
+let color10 = "#674E68"
+let color11 = "#863D4C"
+let color12 = "#9C546E"
+let color13 = "#D16775"
+let color14 = "#A86989"
+let color15 = "#e0b0bb"
